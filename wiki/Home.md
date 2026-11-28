@@ -204,7 +204,8 @@ Ambos obtienen el mismo rendimiento; se elige la **Regresión Logística** por s
 
 **PyGWalker**
 
-10. **Exploración libre tipo Tableau.** Se carga el dataset integrado en la interfaz de PyGWalker, donde se pueden crear gráficos arrastrando campos (por ejemplo, `flavonoides` en X, `prolina` en Y y `cultivar` en color), aplicar filtros y cambiar el tipo de gráfico sin escribir código.
+10. **Exploración libre tipo Tableau.** Se carga el dataset integrado en la interfaz de PyGWalker, donde se pueden crear gráficos arrastrando campos (por ejemplo, `flavonoides` en X, `prolina` en Y y `cultivar` en color), aplicar filtros y cambiar el tipo de gráfico sin escribir código. En la captura se construyó una dispersión de flavonoides (X) vs. prolina (Y) coloreada por cultivar: Barolo se ubica arriba a la derecha (prolina y flavonoides altos), Barbera a la izquierda (flavonoides bajos) y Grignolino abajo al centro (prolina baja).
+   ![PyGWalker](https://raw.githubusercontent.com/GianfrancoLozada/proyecto-vinos-ia/main/img/10_pygwalker_flavonoides_prolina.png)
 
 ---
 
